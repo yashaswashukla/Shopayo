@@ -94,7 +94,7 @@ export default function Dashboard() {
             Dashboard
           </h1>
           <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">
-            Overview of your wholesale business
+            Overview of your business
           </p>
         </div>
       </div>

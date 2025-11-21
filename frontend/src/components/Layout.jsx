@@ -57,7 +57,7 @@ export default function Layout() {
           {/* Logo */}
           <div className="h-16 flex items-center justify-between px-6 border-b border-gray-200 dark:border-gray-700">
             <h1 className="text-xl font-bold text-primary-600 dark:text-primary-400">
-              Wholesale MS
+              Shopayo
             </h1>
             <button
               onClick={() => setSidebarOpen(false)}
